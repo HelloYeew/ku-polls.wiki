@@ -1,5 +1,7 @@
 - List of question or surveys that need to conduct in KU.
 - Have a history on the previous submitted answer
 - Allow to submit new choices if the form settings are set to allow it.
+- Can edit the answer that is already submitted.
 - Can set the start and end date of the form so the form can automatically opened and closed.
+- Can limit the user group to fill the form
 - Unlimited number of form
