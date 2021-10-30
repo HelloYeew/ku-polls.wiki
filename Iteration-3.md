@@ -9,12 +9,12 @@
 1. Users can login and sign up to vote
 2. Only user who authenticate or login to website can vote
 3. Each user can vote only 1 vote per poll.
- * If user select a poll they already vote before, show his latest poll result.
- * User can change choice by select a new choice and submit it again.
+   * If user select a poll they already vote before, show his latest poll result.
+   * User can change choice by select a new choice and submit it again.
 3. Have logging event with IP address on
- * User log in or log out
- * Unsuccessful attempt
- * Submit a vote
+   * User log in or log out
+   * Unsuccessful attempt
+   * Submit a vote
 
 # Acceptance Criteria
 
